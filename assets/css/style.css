@@ -1,0 +1,227 @@
+@import url(reset.css);
+
+@font-face {
+    font-family: roboto;
+    src: url(/assets/fonts/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+
+body {
+    margin: 0;
+    font-family: roboto, Arial, sans-serif;
+    background: #f9f9f9;
+    
+}
+
+#header-1 {
+    padding: 18px;
+    background: rgb(255, 255, 255);
+    box-shadow: 4px 4px 8px rgb(110, 110, 110);
+    
+}
+
+.itens {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#header-1 .itens .itens-2 {
+    border: 1px solid lightgray;
+    width: 300px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    position: relative;
+}
+#img-1{
+    width: 25px;
+    height: 30px;
+    position: absolute;
+    right: 0;
+    background: #fff ;
+    border-left: 1px solid #dfdfdf;
+    
+}
+
+#botao-1{
+    background: rgb(255, 1, 1);
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+#botao-1:hover{
+    background-color: rgb(209, 2, 2);
+}
+
+/* LAYOUT PRINCIPAL */
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr; 
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+}
+
+/* VIDEO PRINCIPAL */
+#secao-principal {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#descricao-video {
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.icones-do-video {
+    display: flex;
+    gap: 20px;
+    margin: 15px 0;
+}
+
+#views-video {
+    font-size: 0.95rem;
+    margin-top: 10px;
+    color: #555;
+}
+
+#paragrafo-do-video {
+    margin-top: 15px;
+    line-height: 1.4;
+}
+
+
+#novos-videos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.new-videos {
+    display: grid;
+    grid-template-columns: 160px 1fr; 
+    gap: 10px;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.new-videos:hover {
+    transform: scale(1.02);
+}
+
+.new-videos img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-info {
+    padding: 5px;
+    
+}
+
+.video-info h4 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #111;
+}
+
+.video-info p {
+    margin: 5px 0 0;
+    font-size: 1rem;
+    color: #555;
+}
+
+
+footer {
+    background: rgb(2, 2, 2);
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-weight: normal;
+    height: 100px;
+    width: 100%;
+    
+}
+
+footer .secoes-footer-1{
+    flex-direction: row;
+    display: flex;
+    justify-content: space-around;
+   
+}
+@media (max-width: 768px) {
+
+    .itens-2 {
+        width: 150px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    #imagem-principal{
+        width: 370px;
+        padding: 0;
+    }
+
+    #descricao-video{
+        word-break: normal;
+    }
+    
+    main {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    #secao-principal {
+        padding: 10px;
+    }
+
+    
+    #novos-videos {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .new-videos {
+        min-width: 100%;
+    }
+
+   
+    footer .secoes-footer-1 {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #descricao-video, #views-video, #paragrafo-do-video {
+        width: 100%;
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .icones-do-video{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+    }
+
+}
+
+
+
+
+
